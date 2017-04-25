@@ -1,5 +1,12 @@
-Welcome to the OutlookOkan wiki!
+* 使い方  
+[Manual](https://github.com/t-miyake/OutlookOkan/wiki/Manual)  
 
 * 動作確認環境  
   - Windows 10 + Office 2016
   - Windows 7 + Office2013
+
+* 既知の不具合/課題  
+[Known Issues](https://github.com/t-miyake/OutlookOkan/wiki/Known-Issues) 
+
+* ロードマップ  
+[Roadmap](https://github.com/t-miyake/OutlookOkan/wiki/Roadmap)  
