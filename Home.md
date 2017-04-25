@@ -2,8 +2,8 @@
 [Manual](https://github.com/t-miyake/OutlookOkan/wiki/Manual)  
 
 * 動作確認環境  
-  - Windows 10 + Office 2016
-  - Windows 7 + Office2013
+  - Windows 10 + Office 2016 (32bit版)
+  - Windows 7 + Office 2013　(32bit版)
 
 * 既知の不具合/課題  
 [Known Issues](https://github.com/t-miyake/OutlookOkan/wiki/Known-Issues) 
