@@ -11,7 +11,7 @@
 * ロードマップ  
 [Roadmap](https://github.com/t-miyake/OutlookOkan/wiki/Roadmap)  
 
-* 作っている人への連絡先  
+* 作っている人の連絡先  
   [Twitter](https://twitter.com/T_Miyake)  
   [Facebook](https://www.facebook.com/takafumi.miyake)  
   [会社HP](https://www.noraneko.co.jp)
