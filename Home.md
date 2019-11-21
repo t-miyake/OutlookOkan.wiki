@@ -16,7 +16,7 @@
 * 既知の不具合/課題  
 [Known Issues](https://github.com/t-miyake/OutlookOkan/wiki/Known-Issues) 
 
-* ロードマップ(更新予定)  
+* ロードマップ(今後の更新予定)  
 [Roadmap](https://github.com/t-miyake/OutlookOkan/wiki/Roadmap)  
 
 * 開発元  
