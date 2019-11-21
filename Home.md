@@ -11,7 +11,7 @@
 * 非対応環境
   - Office 2010及びそれ以前のバージョンには非対応です。(対応予定はありません)
   - ストアアプリ版のOfficeには非対応です。(VSTOアドインに非対応のため)
-  - Web版やMac版のOutlookには非対応です。(有償サービスとしてのご提供を予定しています。)
+  - Web版やMac版のOutlookには非対応です。(有償サービスとしてのご提供を予定しています)
 
 * 既知の不具合/課題  
 [Known Issues](https://github.com/t-miyake/OutlookOkan/wiki/Known-Issues) 
