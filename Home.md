@@ -2,16 +2,20 @@
 [Manual](https://github.com/t-miyake/OutlookOkan/wiki/Manual)  
 
 * 動作確認環境  
+※ARM64版Windows10でご利用の場合、32bit版をご利用ください。  
   - Windows 10 + Office 2019 (32bit版および64bit版)
   - Windows 10 + Office 2016 (32bit版および64bit版)
   - Windows 10 + Office 2013 (32bit版および64bit版)
   - Windows 7 + Office 2016 (32bit版および64bit版)
   - Windows 7 + Office 2013 (32bit版および64bit版)
 
+
+
 * 非対応環境
   - Office 2010及びそれ以前のバージョンには非対応です。(対応予定はありません)
   - ストアアプリ版のOfficeには非対応です。(VSTOアドインに非対応のため)
-  - Web版やMac版のOutlookには非対応です。(有償サービスとしてのご提供を予定しています)
+  - Web版Outlook(Outlook on the web)対応版(有償)は[こちら](https://www.noraneko.co.jp/OutlookOkan/owa/)です。
+  - Mac版のOutlookには非対応です。
 
 * 既知の不具合/課題  
 [Known Issues](https://github.com/t-miyake/OutlookOkan/wiki/Known-Issues) 
