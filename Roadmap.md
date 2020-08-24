@@ -1,6 +1,6 @@
 ## Web版のOutlookへの対応について
 有償サービスとして、ご提供しています。    
-詳細は以下ををご覧いただくか、[株式会社のらねこ](https://www.noraneko.co.jp) までお問い合わせください。  
+詳細は以下をご覧いただくか、[株式会社のらねこ](https://www.noraneko.co.jp) までお問い合わせください。  
 [Outlook Okan for Outlook on the web (Office 365)](https://noraneko.co.jp/OutlookOkan/owa/)
 
 ## 追加予定/改善予定(検討中を含む)
