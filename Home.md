@@ -2,7 +2,7 @@
 [Manual](https://github.com/t-miyake/OutlookOkan/wiki/Manual)  
 
 * 動作確認環境  
-※ARM64版Windows10でご利用の場合、32bit版をご利用ください。  
+  - Windows 11 + Office 2019 (64bit版)
   - Windows 10 + Office 2019 (32bit版および64bit版)
   - Windows 10 + Office 2016 (32bit版および64bit版)
   - Windows 10 + Office 2013 (32bit版および64bit版)
