@@ -2,8 +2,10 @@
 [Manual](https://github.com/t-miyake/OutlookOkan/wiki/Manual)  
 
 * 動作確認環境  
+  - Windows 11 + Microsoft 365 Apps (64bit版)
   - Windows 11 + Office 2019 (64bit版)
   - Windows 10 + Office 2019 (32bit版および64bit版)
+  - Windows 10 + Microsoft 365 Apps (32bit版および64bit版)
   - Windows 10 + Office 2016 (32bit版および64bit版)
   - Windows 10 + Office 2013 (32bit版および64bit版)
   - Windows 7 + Office 2016 (32bit版および64bit版)
