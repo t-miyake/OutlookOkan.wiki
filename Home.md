@@ -1,6 +1,12 @@
 * 使い方  
 [Manual](https://github.com/t-miyake/OutlookOkan/wiki/Manual)  
 
+* 対応OS
+ - Windows 7 以降
+
+* 対応Outlook
+ - 2013以降
+
 * 動作確認環境  
   - Windows 11 + Microsoft 365 Apps (64bit版)
   - Windows 11 + Office 2021 (64bit版)
