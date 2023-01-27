@@ -3,6 +3,7 @@
 
 * 動作確認環境  
   - Windows 11 + Microsoft 365 Apps (64bit版)
+  - Windows 11 + Office 2021 (64bit版)
   - Windows 11 + Office 2019 (64bit版)
   - Windows 10 + Microsoft 365 Apps (32bit版および64bit版)
   - Windows 10 + Office 2019 (32bit版および64bit版)
