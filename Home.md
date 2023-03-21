@@ -24,7 +24,7 @@
   - Office 2010及びそれ以前のバージョンには非対応です。(対応予定はありません)
   - ストアアプリ版のOfficeには非対応です。(VSTOアドインに非対応のため)
   - Web版Outlook(Outlook on the web)対応版(有償)は[こちら](https://www.noraneko.co.jp/OutlookOkan/owa/)です。
-  - Mac版のOutlookには非対応です。(Web版Outlook用を拡張して対応したものを提供予定です。)
+  - Mac版のOutlookや新しいWindows版Outlook、ストアアプリ版のOutlook対応版は[こちら](https://www.noraneko.co.jp/OutlookOkan/owa/)です。
 
 * 既知の不具合/課題  
 [Known Issues](https://github.com/t-miyake/OutlookOkan/wiki/Known-Issues) 
